@@ -2,8 +2,8 @@ use std::sync::Arc;
 use std::time::{Duration, Instant};
 use tokio::sync::Mutex;
 
-const DEFAULT_PROVIDER: &str = "deepseek";
-const DEFAULT_MODEL: &str = "deepseek-chat";
+const DEFAULT_PROVIDER: &str = "mistral";
+const DEFAULT_MODEL: &str = "mistral-medium-latest";
 const CACHE_TTL: Duration = Duration::from_secs(60);
 
 #[derive(Clone)]

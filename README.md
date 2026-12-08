@@ -1,11 +1,11 @@
 # YAML Formatter HTTP Service
 
-A simple HTTP service that takes a YAML file as input and returns a formatted YAML file as output, following a specific template structure using DeepSeek (default) or Mistral.
+A simple HTTP service that takes a YAML file as input and returns a formatted YAML file as output, following a specific template structure using Mistral (default) or DeepSeek.
 
 ## Features
 
 - HTTP endpoint for file uploads
-- Formats YAML using DeepSeek or Mistral (chosen in Admin → AI model)
+- Formats YAML using Mistral or DeepSeek (chosen in Admin → AI model)
 - Returns formatted YAML file
 - Basic error handling and logging
 - Environment variable configuration for API keys

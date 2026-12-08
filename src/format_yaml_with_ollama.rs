@@ -12,8 +12,8 @@ use crate::{
 };
 
 /// An AI provider the uploader can format with. Both speak the OpenAI-style
-/// chat-completions API, so one call serves them. DeepSeek, first, is the
-/// default; Mistral the alternative.
+/// chat-completions API, so one call serves them. Mistral, first, is the
+/// default; DeepSeek the alternative.
 pub struct Provider {
     pub id: &'static str,
     pub label: &'static str,
@@ -23,16 +23,16 @@ pub struct Provider {
 
 pub const PROVIDERS: &[Provider] = &[
     Provider {
-        id: "deepseek",
-        label: "DeepSeek",
-        endpoint: "https://api.deepseek.com/v1/chat/completions",
-        key_var: "DEEPSEEK_API_KEY",
-    },
-    Provider {
         id: "mistral",
         label: "Mistral",
         endpoint: "https://api.mistral.ai/v1/chat/completions",
         key_var: "MISTRAL_API_KEY",
+    },
+    Provider {
+        id: "deepseek",
+        label: "DeepSeek",
+        endpoint: "https://api.deepseek.com/v1/chat/completions",
+        key_var: "DEEPSEEK_API_KEY",
     },
 ];
 
